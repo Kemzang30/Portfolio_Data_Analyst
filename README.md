@@ -35,5 +35,6 @@
 
 ## Contact
 
-- E-mail : *à compléter*
-- LinkedIn : *à compléter*
+- E-mail : *kentsa-1959687@bem.sn*
+- LinkedIn : *Franky KEMZANG*
+- Tel : *+221 77 091 99 12*
